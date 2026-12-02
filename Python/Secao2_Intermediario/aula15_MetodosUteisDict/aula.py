@@ -19,7 +19,30 @@ pessoa = {
     'sobrenome': 'Ferreira',
     'idade': 45,
     'altura': 1.75,
+    #'peso': 80
 }
-
-print(len(pessoa))
-print (pessoa.__len__())
+#==============LEN===================
+#print(len(pessoa))
+#print (pessoa.__len__())
+#==============KEYS===================
+"""
+#print(list(pessoa.keys()))
+for chave in pessoa.keys():
+    print(chave)
+"""
+#==============VALUES===================
+"""
+print(list(pessoa.values()))
+for valor in pessoa.values():
+    print(valor)
+"""
+#==============ITEMS===================
+"""
+print(list(pessoa.items()))
+for chave, valor in pessoa.items():
+    print(chave, valor)
+"""
+#==============SET DEFAULT===================
+pessoa.setdefault('peso', 0)
+print(pessoa['peso'])
+#==============VALUES===================
